@@ -1,0 +1,19 @@
+{
+  "name": "md-knowledge-manager-agent",
+  "version": "1.0.0-r5c60f357aa0a",
+  "description": "CLAUDE.md specialist for creating, maintaining, and optimizing project-specific AI instructions that survive context compaction and guide...",
+  "author": {
+    "name": "HeyClaude",
+    "url": "https://heyclau.de"
+  },
+  "homepage": "https://heyclau.de/entry/agents/claude-md-knowledge-manager-agent",
+  "keywords": [
+    "claude-md",
+    "project-instructions",
+    "knowledge-management",
+    "ai-guidance",
+    "documentation",
+    "context-preservation"
+  ],
+  "displayName": "CLAUDE.md Knowledge Manager Agent - Claude Code Agents"
+}

@@ -1,0 +1,18 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "name": "pagespeed-insights-optimizer",
+  "version": "1.0.0-rfa5ae23c2b3c",
+  "description": "Measures a page with Lighthouse, fixes what holds back LCP, CLS and blocking time without changing the design, and proves each gain with repeated runs.",
+  "author": {
+    "name": "HeyClaude",
+    "url": "https://heyclau.de"
+  },
+  "homepage": "https://heyclau.de/entry/skills/pagespeed-insights-optimizer",
+  "keywords": [
+    "pagespeed",
+    "lighthouse",
+    "core-web-vitals",
+    "web-performance",
+    "optimization"
+  ]
+}

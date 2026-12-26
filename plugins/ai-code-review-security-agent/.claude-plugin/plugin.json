@@ -1,0 +1,17 @@
+{
+  "name": "ai-code-review-security-agent",
+  "version": "1.0.0-r475f0f618e3f",
+  "description": "A subagent without edit tools. It finds security holes in a change, names the attack for each one, and leaves out advice that nobody can act on.",
+  "author": {
+    "name": "HeyClaude",
+    "url": "https://heyclau.de"
+  },
+  "homepage": "https://heyclau.de/entry/agents/ai-code-review-security-agent",
+  "keywords": [
+    "security",
+    "code-review",
+    "subagent",
+    "vulnerabilities"
+  ],
+  "displayName": "Security Review Agent for Claude Code"
+}

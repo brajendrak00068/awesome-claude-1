@@ -1,0 +1,18 @@
+{
+  "name": "optimize",
+  "version": "1.0.0-rb48fa96471f6",
+  "description": "Advanced performance optimization with bottleneck analysis, memory profiling, and automated improvements",
+  "author": {
+    "name": "HeyClaude",
+    "url": "https://heyclau.de"
+  },
+  "homepage": "https://heyclau.de/entry/commands/optimize",
+  "keywords": [
+    "performance",
+    "optimization",
+    "profiling",
+    "bottleneck",
+    "efficiency"
+  ],
+  "displayName": "/optimize - Performance Optimizer Command for Claude Code"
+}

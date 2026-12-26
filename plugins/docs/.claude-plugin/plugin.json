@@ -1,0 +1,18 @@
+{
+  "name": "docs",
+  "version": "1.0.0-r9d3dea182484",
+  "description": "Custom .claude/commands/docs.md recipe for repeatable documentation drafting without claiming an official built-in /docs command.",
+  "author": {
+    "name": "HeyClaude",
+    "url": "https://heyclau.de"
+  },
+  "homepage": "https://heyclau.de/entry/commands/docs",
+  "keywords": [
+    "documentation",
+    "commands",
+    "custom-command",
+    "readme",
+    "api-docs"
+  ],
+  "displayName": "/docs - Documentation Drafting Custom Command"
+}

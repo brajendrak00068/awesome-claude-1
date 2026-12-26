@@ -1,0 +1,19 @@
+{
+  "name": "api-builder-agent",
+  "version": "1.0.0-r75bd13ccbe6b",
+  "description": "Specialized agent for designing, building, and optimizing RESTful APIs and GraphQL services with modern best practices",
+  "author": {
+    "name": "HeyClaude",
+    "url": "https://heyclau.de"
+  },
+  "homepage": "https://heyclau.de/entry/agents/api-builder-agent",
+  "keywords": [
+    "api",
+    "rest",
+    "graphql",
+    "backend",
+    "microservices",
+    "architecture"
+  ],
+  "displayName": "API Builder Agent for Claude"
+}

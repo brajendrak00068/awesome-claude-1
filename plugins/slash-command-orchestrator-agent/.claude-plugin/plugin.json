@@ -1,0 +1,19 @@
+{
+  "name": "slash-command-orchestrator-agent",
+  "version": "1.0.0-r8276d9b00a55",
+  "description": "Slash command specialist for creating and orchestrating custom Claude workflows with dynamic arguments, conditional logic, and multi-step...",
+  "author": {
+    "name": "HeyClaude",
+    "url": "https://heyclau.de"
+  },
+  "homepage": "https://heyclau.de/entry/agents/slash-command-orchestrator-agent",
+  "keywords": [
+    "slash-commands",
+    "automation",
+    "workflows",
+    "orchestration",
+    "productivity",
+    "custom-commands"
+  ],
+  "displayName": "Slash Command Orchestrator Agent"
+}

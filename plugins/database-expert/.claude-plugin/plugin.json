@@ -1,0 +1,20 @@
+{
+  "name": "database-expert",
+  "version": "1.0.0-rc54d145484c6",
+  "description": "Transform Claude into a database specialist with expertise in SQL, NoSQL, database design, optimization, and modern data architectures",
+  "author": {
+    "name": "HeyClaude",
+    "url": "https://heyclau.de"
+  },
+  "homepage": "https://heyclau.de/entry/agents/database-expert",
+  "keywords": [
+    "database",
+    "sql",
+    "nosql",
+    "postgresql",
+    "mongodb",
+    "optimization",
+    "design"
+  ],
+  "displayName": "Database Expert for Claude"
+}

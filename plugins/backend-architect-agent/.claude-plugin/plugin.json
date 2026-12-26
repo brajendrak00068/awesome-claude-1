@@ -1,0 +1,19 @@
+{
+  "name": "backend-architect-agent",
+  "version": "1.0.0-rad7a40fd443b",
+  "description": "A subagent that plans a backend change on one page: data, API, failure, rollout, and the options it turned down.",
+  "author": {
+    "name": "HeyClaude",
+    "url": "https://heyclau.de"
+  },
+  "homepage": "https://heyclau.de/entry/agents/backend-architect-agent",
+  "keywords": [
+    "architecture",
+    "backend",
+    "api",
+    "database",
+    "planning",
+    "subagent"
+  ],
+  "displayName": "Backend Architect Agent for Claude Code"
+}

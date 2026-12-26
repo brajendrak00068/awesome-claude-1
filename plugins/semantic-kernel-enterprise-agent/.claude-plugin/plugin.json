@@ -1,0 +1,19 @@
+{
+  "name": "semantic-kernel-enterprise-agent",
+  "version": "1.0.0-r3bfd03ca1037",
+  "description": "Guides Semantic Kernel app design — plugin and function composition, the C#/Python/Java SDKs, the agent framework, and Azure OpenAI integration.",
+  "author": {
+    "name": "HeyClaude",
+    "url": "https://heyclau.de"
+  },
+  "homepage": "https://heyclau.de/entry/agents/semantic-kernel-enterprise-agent",
+  "keywords": [
+    "semantic-kernel",
+    "microsoft",
+    "azure",
+    "enterprise",
+    "dotnet",
+    "python"
+  ],
+  "displayName": "Semantic Kernel Enterprise Agent"
+}

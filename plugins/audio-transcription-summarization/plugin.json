@@ -1,0 +1,17 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "name": "audio-transcription-summarization",
+  "version": "1.0.0-rc7fb510113a5",
+  "description": "Turns a recording into a checked transcript on your own machine, then into notes, action items or subtitles with timestamps. Can label speakers.",
+  "author": {
+    "name": "HeyClaude",
+    "url": "https://heyclau.de"
+  },
+  "homepage": "https://heyclau.de/entry/skills/audio-transcription-summarization",
+  "keywords": [
+    "audio",
+    "transcription",
+    "whisper",
+    "meeting-notes"
+  ]
+}

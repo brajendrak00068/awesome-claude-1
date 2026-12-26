@@ -1,0 +1,18 @@
+{
+  "name": "debug",
+  "version": "1.0.0-r65e8360c6790",
+  "description": "Advanced debugging assistant with root cause analysis, step-by-step troubleshooting, and automated fix suggestions",
+  "author": {
+    "name": "HeyClaude",
+    "url": "https://heyclau.de"
+  },
+  "homepage": "https://heyclau.de/entry/commands/debug",
+  "keywords": [
+    "debugging",
+    "troubleshooting",
+    "error-analysis",
+    "diagnostics",
+    "fixes"
+  ],
+  "displayName": "/debug - Debugging Assistant Command for Claude Code"
+}

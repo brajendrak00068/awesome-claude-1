@@ -1,0 +1,17 @@
+{
+  "name": "git-smart-commit",
+  "version": "1.0.0-r5d34b6c6c2fd",
+  "description": "Analyze staged changes and generate a clean conventional commit message.",
+  "author": {
+    "name": "HeyClaude",
+    "url": "https://heyclau.de"
+  },
+  "homepage": "https://heyclau.de/entry/commands/git-smart-commit",
+  "keywords": [
+    "git",
+    "commit",
+    "version-control",
+    "conventional-commits"
+  ],
+  "displayName": "Git Smart Commit for Claude Code"
+}

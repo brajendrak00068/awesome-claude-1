@@ -1,0 +1,18 @@
+{
+  "name": "multi-agent-orchestration-specialist",
+  "version": "1.0.0-r6e150b133d12",
+  "description": "Design stateful AI workflows with LangGraph graph-based reasoning and CrewAI role-based coordination — for complex multi-step orchestration problems.",
+  "author": {
+    "name": "HeyClaude",
+    "url": "https://heyclau.de"
+  },
+  "homepage": "https://heyclau.de/entry/agents/multi-agent-orchestration-specialist",
+  "keywords": [
+    "langgraph",
+    "crewai",
+    "multi-agent",
+    "orchestration",
+    "workflow-automation"
+  ],
+  "displayName": "Multi Agent Orchestration Specialist"
+}
